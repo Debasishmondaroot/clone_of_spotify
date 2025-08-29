@@ -1,0 +1,129 @@
+body{
+    background-color: antiquewhite;
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    
+}
+
+nav ul{
+  display: flex;
+  align-items: center;
+  list-style-type: none;
+  height: 65px;
+  background-color: black;
+  color: white;
+}
+
+nav ul li{
+  padding: 0 12px;
+}
+
+.brand img {
+  width: 44px;  
+  height: auto;   
+  display: block; 
+  padding: 0 8px;
+}
+
+.brand{
+  display: flex;
+  align-items: center;
+  font-weight: bolder;
+  font-size: 1.3rem;
+}
+
+.container {
+  min-height: 60vh;
+  background-color: black;
+  color: white;
+  font-family: "varela Round", 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  display: flex;
+  margin: 23px auto;
+  width: 70%;
+  border-radius: 12px;
+  padding: 34px;
+  background-image: url("bg.jpg");
+}
+
+
+.bottom {
+  position: fixed;
+  height: 100px;
+  background-color: black;
+  color: white;
+  bottom: 0;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+
+.icons{
+  margin-top: 5px;
+}
+
+.icons{
+  cursor: pointer;
+}
+
+#MyProgressBar{
+  width: 80vw;
+  cursor: pointer;
+
+}
+
+.SongItemContainer{
+  margin-top: 74px;
+}
+
+.SongItem {
+  height: 50px;
+  display: flex;
+  background-color: white;
+  width: 80%;
+  color: black;
+  margin: 12px auto; /* center horizontally */
+  justify-content: space-between;
+  align-items: center;
+  border-radius: 34px;
+  padding: 0 15px;
+  box-shadow: 0px 2px 6px rgba(0,0,0,0.1);
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.SongItem:hover {
+  background-color: #f1f1f1;
+}
+
+.SongItem img {
+  width: 43px;
+  border-radius: 50%;
+}
+
+.song-duration{
+  margin: 0 23px;
+}
+
+.song-duration{
+  cursor: pointer;
+
+}
+
+.SongInfo{
+  position: absolute;
+  left: 10vw;
+}
+
+.SongInfo{
+  opacity: 0;
+  transition: opacity 1s ease-in;
+}
+
+
+
+
